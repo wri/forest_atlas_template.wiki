@@ -8,9 +8,9 @@ Rasters should be provided as TIFFs in the following format:
 * NoData value set to 255
 * In the local projection of the country
 
-There should be Rasters for the following with the values:
+There should be Rasters for the following indicators with these values:
 
-1. Land Cover
+Land Cover
 * 0 = No Data
 * 1 = Forestland
 * 2 = Grassland
@@ -19,24 +19,24 @@ There should be Rasters for the following with the values:
 * 5 = Settlement
 * 6 = Otherland
 
-2. Population Density
+Population Density
 * 1 = <=20
 * 2 = 20-50
 * 3 = 50-150 
 * 4 =  150-500
 * 5 = >500
 
-3. Slope 
+Slope 
 * 1 = <=30%
 * 2 = 30-60%
 * 3 = >60%
 
-4. Tree Cover Density
+Tree Cover Density
 * 1 = <=10%
 * 2 = 10-30%
 * 3 = >30%
 
-5. All Options TIFF for slope analysis
+All Options TIFF for slope analysis
 * 1 = Area not meeting criteria for any potential/no data
 * 2 and up => potential restoration options
 
@@ -47,7 +47,9 @@ The first 5 TIFFs should always be added to the Mosaic Dataset in this order:
 * Slope 
 * Tree Cover Density
 * All Options TIFF for slope analysis
+
 ![](http://blueraster-wri.s3.amazonaws.com/imgs/image_service.png)
+
 This is to minimize the configuration for the users when creating the application in ArcGIS Online and because these 5 rasters are required for the analysis.  The other rasters (OBJECTIF 6+) are the different restoration options and can change per country.
 
 **Data Requirements for MapService/WebMap**
@@ -60,4 +62,5 @@ This is to minimize the configuration for the users when creating the applicatio
 2. Enter the image service url for your country – should be provided by GIS Analyst
 3. Enter the names of the restoration options (in the order you want them to appear in the analysis dropdown in the application) comma separated by their OBJECTID in the analysis service in the individual lines provided.
 4. Enter the names of the slope analysis values (minus the first one which should be ‘Area not meeting criteria’) from the All options layer, separated by semicolons, and in the order their values appear in the raster. 
+
 ![](http://blueraster-wri.s3.amazonaws.com/imgs/config.png)
