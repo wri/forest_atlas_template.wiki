@@ -58,9 +58,9 @@ This is to minimize the configuration for the users when creating the applicatio
 * All layers should be in Web Mercator Auxiliary Sphere projection
 
 **Configuring the application in ArcGIS Online**
-1 - Check the checkbox to turn on the analysis module
-2 - Enter the image service url for your country – should be provided by GIS Analyst
-3 - Enter the names of the restoration options (in the order you want them to appear in the analysis dropdown in the application) comma separated by their OBJECTID in the analysis service in the individual lines provided.
-4 - Enter the names of the slope analysis values (minus the first one which should be ‘Area not meeting criteria’) from the All options layer, separated by semicolons, and in the order their values appear in the raster. 
+* Check the checkbox to turn on the analysis module
+* Enter the image service url for your country – should be provided by GIS Analyst
+* Enter the names of the restoration options (in the order you want them to appear in the analysis dropdown in the application) comma separated by their OBJECTID in the analysis service in the individual lines provided.
+* Enter the names of the slope analysis values (minus the first one which should be ‘Area not meeting criteria’) from the All options layer, separated by semicolons, and in the order their values appear in the raster. 
 
 ![](http://blueraster-wri.s3.amazonaws.com/imgs/config.png)
