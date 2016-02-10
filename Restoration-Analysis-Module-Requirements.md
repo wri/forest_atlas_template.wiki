@@ -40,7 +40,7 @@ All Options TIFF for slope analysis
 * 1 = Area not meeting criteria for any potential/no data
 * 2 and up => potential restoration options
 
- 
+
 The first 5 TIFFs should always be added to the Mosaic Dataset in this order:
 * Land Cover
 * Population Density
