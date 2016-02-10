@@ -36,7 +36,7 @@ _Tree Cover Density_
 * 2 = 10-30%
 * 3 = >30%
 
-All Options TIFF for slope analysis
+_All Options TIFF for slope analysis_
 * 1 = Area not meeting criteria for any potential/no data
 * 2 and up => potential restoration options
 
