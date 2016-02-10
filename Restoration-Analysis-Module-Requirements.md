@@ -4,7 +4,7 @@ Rasters should be provided as TIFFs to the GIS Analyst in the following format:
 * 8 bit unsigned integer
 * No pyramids built
 * Statistics calculated
-* Values in the raster incrementing by 1 (e.g. 0,1,2,3,4,5,6)
+* Values in the rasters incrementing by 1 (e.g. 0,1,2,3,4,5,6)
 * NoData value set to 255
 * In the local projection of the country
 
