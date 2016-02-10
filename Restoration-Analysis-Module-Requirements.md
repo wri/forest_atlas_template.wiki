@@ -17,20 +17,24 @@ There should be Rasters for the following with the values:
 * 4 = Wetland
 * 5 = Settlement
 * 6 = Otherland
+
 2. Population Density
 * 1 = <=20
 * 2 = 20-50
 * 3 = 50-150 
 * 4 =  150-500
 * 5 = >500
+
 3. Slope 
 * 1 = <=30%
 * 2 = 30-60%
 * 3 = >60%
+
 4. Tree Cover Density
 * 1 = <=10%
 * 2 = 10-30%
 * 3 = >30%
+
 5. All Options TIFF for slope analysis
 * 1 = Area not meeting criteria for any potential/no data
 * 2 and up => potential restoration options
