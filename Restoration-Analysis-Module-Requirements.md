@@ -9,6 +9,7 @@ Rasters should be provided as TIFFs in the following format:
 * In the local projection of the country
 
 There should be Rasters for the following with the values:
+
 1. Land Cover
 * 0 = No Data
 * 1 = Forestland
