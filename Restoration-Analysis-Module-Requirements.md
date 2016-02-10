@@ -1,6 +1,6 @@
 **Data Requirements for Analysis**
 
-Rasters should be provided as TIFFs in the following format:
+Rasters should be provided as TIFFs to the GIS Analyst in the following format:
 * 8 bit unsigned integer
 * No pyramids built
 * Statistics calculated
