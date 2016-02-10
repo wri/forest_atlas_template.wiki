@@ -10,7 +10,7 @@ Rasters should be provided as TIFFs to the GIS Analyst in the following format:
 
 There should be Rasters for the following indicators with these values:
 
-Land Cover
+_Land Cover_
 * 0 = No Data
 * 1 = Forestland
 * 2 = Grassland
@@ -19,19 +19,19 @@ Land Cover
 * 5 = Settlement
 * 6 = Otherland
 
-Population Density
+_Population Density_
 * 1 = <=20
 * 2 = 20-50
 * 3 = 50-150 
 * 4 =  150-500
 * 5 = >500
 
-Slope 
+_Slope_ 
 * 1 = <=30%
 * 2 = 30-60%
 * 3 = >60%
 
-Tree Cover Density
+_Tree Cover Density_
 * 1 = <=10%
 * 2 = 10-30%
 * 3 = >30%
